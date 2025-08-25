@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard Policial</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+  /* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(145deg, #0e0e0e, #1a1a1a);
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+  border-bottom: 1px solid #00b7ff44;
+  width: 100%;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #00b7ff;
+  text-shadow: 0 0 10px #00b7ff88;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* Layout principal */
+.wrapper {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Imagem */
+.imagem-centro {
+  width: 260px;
+  height: auto;
+  border-radius: 10px;
+  user-select: none;
+}
+
+/* Texto central */
+.text-center {
+  color: #00b7ff;
+  text-align: center;
+  user-select: none;
+}
+
+.text-center h2 {
+  font-size: 13rem;
+  font-weight: 900;
+  margin-bottom: -2rem;
+  text-shadow: 0 0 15px #00b7ffcc;
+}
+
+.text-center p {
+  font-size: 1.5rem;
+  color: #88c7ffcc;
+  font-weight: 600;
+}
+
+/* Container dos botões */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 280px;
+}
+
+/* Cards */
+a.card {
+  text-decoration: none;
+  background: #1f1f1f;
+  padding: 0.8rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,183,255, 0.08);
+  border: 1px solid #00b7ff33;
+  width: 80%; /* largura reduzida */
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.8rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+a.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 15px #00b7ff66;
+}
+
+.card i {
+  font-size: 1.6rem;
+  color: #00b7ff;
+  flex-shrink: 0;
+}
+
+.card .text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card h3 {
+  font-size: 1rem;
+  color: #fff;
+  margin: 0;
+}
+
+.card p {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 0.2rem;
+}
+
+/* Rodapé */
+footer {
+  margin-top: auto;
+  padding: 1rem;
+  text-align: center;
+  color: #00b7ff;
+  border-top: 1px solid #00b7ff22;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+  .text-center h2 {
+    font-size: 5rem;
+  }
+
+  .text-center p {
+    font-size: 1.2rem;
+  }
+
+  .container {
+    width: 240px;
+  }
+
+  a.card {
+    width: 85%;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .imagem-centro {
+    width: 220px;
+  }
+
+  .text-center h2 {
+    font-size: 3rem;
+    margin-bottom: -1rem;
+  }
+
+  .text-center p {
+    font-size: 1rem;
+  }
+
+  .container {
+    width: 100%;
+    align-items: center;
+  }
+
+  a.card {
+    width: 90%;
+    justify-content: center;
+  }
+}
+
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>Polícia Civil do Estado do Pará</h1>
+    <p>Painel de Acesso Rápido</p>
+  </header>
+
+  <div class="wrapper">
+    <img src="./IMG/Brasão_pcpa.png" alt="LogoPolicia" class="imagem-centro" />
+
+    <div class="text-center">
+      <h2>SIVA</h2>
+      <p>Sistema Interno de Veículos Aprendidos</p>
+    </div>
+
+    <div class="container">
+      <a class="card" href="../HTML/Cad-policial.html">
+        <i class="fas fa-car-side"></i>
+        <div class="text">
+          <h3>Veículos</h3>
+          <p>Registrar apreensão</p>
+        </div>
+      </a>
+
+      <a class="card" href="cadInfPol.html">
+        <i class="fas fa-search"></i>
+        <div class="text">
+          <h3>Consultas</h3>
+          <p>Dados e verificações</p>
+        </div>
+      </a>
+
+      <a class="card" href="relatorios.html">
+        <i class="fas fa-chart-line"></i>
+        <div class="text">
+          <h3>Relatórios</h3>
+          <p>Visualizar estatísticas</p>
+        </div>
+      </a>
+
+      <a class="card" href="usuarios.html">
+        <i class="fas fa-user-shield"></i>
+        <div class="text">
+          <h3>Usuários</h3>
+          <p>Gerenciar acesso</p>
+        </div>
+      </a>
+
+      <a class="card" href="configuracoes.html">
+        <i class="fas fa-cog"></i>
+        <div class="text">
+          <h3>Configurações</h3>
+          <p>Preferências do sistema</p>
+        </div>
+      </a>
+
+      <a class="card" href="logout.html">
+        <i class="fas fa-sign-out-alt"></i>
+        <div class="text">
+          <h3>Sair</h3>
+          <p>Encerrar sessão</p>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Sistema Policial SIVA. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
+
+
+
+
